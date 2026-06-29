@@ -1,0 +1,6 @@
+{
+  "name": "FaithMedia",
+  "description": "Church media creator app for YouTube thumbnails, posters, and social media graphics with easy-to-use templates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
